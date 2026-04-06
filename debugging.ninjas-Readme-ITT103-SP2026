@@ -1,0 +1,48 @@
+Authors: David Smith, Alain Rose
+Date Created: March 31, 2026
+Course: ITT103
+GitHub:https://github.com/arose18-source/Debugging-ninja https://github.com/Davidvisionz/David_Smith_debugging_ninja.POSpy/tree/main 
+
+ASSIGNMENT TITTLE: Best Buy Retail Store Point of Sale (POS) System
+
+
+PURPOSE
+
+This program simulates a Point of Sale (POS) system for Best
+Buy Retail Store. It allows a user to manage products, process customer
+transactions, apply discounts and taxes, accept payment, and generate a
+printed receipt from a text based menu interface.
+
+
+FEATURES
+
+- Product catalog with 10 items (name, price, stock quantity)
+- Add items to cart with stock validation 
+- Once item is stock system shows item quantity 
+- Remove items from cart (full or partial)
+- View cart with itemized totals
+- Checkout with:
+    • 10% sales tax
+    • 5% discount for bills over $5,000
+    • Payment entry and change calculation
+    • Receipt generation
+- Low-stock alerts (warns when stock falls below 5 units)
+- Multiple transactions in one session.
+- Full input validation (non-numeric, negative, and zero inputs rejected)
+- Once items are available system (loops) back to product main menu.
+
+
+ASSUMPTIONS
+
+- All prices are in Jamaican dollars (JMD).
+- Prices and stock quantities are predefined in the catalog.
+- No external database is used; data resets when the program closes.
+- The 5% discount is applied to the subtotal before tax.
+- Tax is applied after the discount.
+
+
+
+LIMITATIONS
+
+- Only one cashier session is supported at a time.
+- Only one session can be done at a time. (Purchases)
